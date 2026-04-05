@@ -31,7 +31,7 @@ Sanjivani K. B. P. Polytechnic, Kopargaon (2021 – 2023)
 
 🎓 **SSC**  
 Sant Janardan Swami Maungiri Maharaj Maharshi School, Kopargaon (2020 – 2021)  
-**Percentage:** 63.43%  
+**Percentage:** 61.43%  
 
 ---
 
